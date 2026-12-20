@@ -1,0 +1,27 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+<PROJECT>/sam/segment_anything/build_sam.py:105: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(f)
+p_baseline 100/500
+p_baseline 200/500
+p_baseline 300/500
+p_baseline 400/500
+p_baseline 500/500
+p_baseline {'iou': 0.8781220344428475, 'boundary_f': 0.7221485349156902, 'latency_ms': 85.25876647233963, 'dice': 0.9236664398320062, 'precision': 0.9769413794595325, 'recall': 0.884538107403838, 'boundary_f_025pct': 0.6482799552585704}
+np_baseline 100/500
+np_baseline 200/500
+np_baseline 300/500
+np_baseline 400/500
+np_baseline 500/500
+np_baseline {'iou': 0.8927156529106378, 'boundary_f': 0.7604002734717744, 'latency_ms': 84.4397885799408, 'dice': 0.9217829085343492, 'precision': 0.955197820932454, 'recall': 0.900997437519613, 'boundary_f_025pct': 0.6730445585767353}
+p_finetuned 100/500
+p_finetuned 200/500
+p_finetuned 300/500
+p_finetuned 400/500
+p_finetuned 500/500
+p_finetuned {'iou': 0.9815705700724088, 'boundary_f': 0.9351705242712176, 'latency_ms': 83.87623828649521, 'dice': 0.9905769693836906, 'precision': 0.9886987847665057, 'recall': 0.992662400980722, 'boundary_f_025pct': 0.8715134780030658}
+np_finetuned 100/500
+np_finetuned 200/500
+np_finetuned 300/500
+np_finetuned 400/500
+np_finetuned 500/500
+np_finetuned {'iou': 0.9811109512469748, 'boundary_f': 0.9340228477223411, 'latency_ms': 83.64638348668814, 'dice': 0.9903293215267213, 'precision': 0.9877315464575169, 'recall': 0.9932106451258071, 'boundary_f_025pct': 0.8596561475273092}

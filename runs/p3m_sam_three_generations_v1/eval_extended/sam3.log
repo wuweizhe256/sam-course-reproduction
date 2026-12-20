@@ -1,0 +1,5 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+<PROJECT>/sam3/sam3/model_builder.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+<CONDA_ROOT>/envs/sam3matting/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)

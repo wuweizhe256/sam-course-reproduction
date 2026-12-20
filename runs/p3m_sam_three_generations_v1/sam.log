@@ -1,0 +1,113 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+<PROJECT>/sam/segment_anything/build_sam.py:105: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(f)
+train 4/9000 loss=0.182228 peak_mib=2807
+train 100/9000 loss=0.102943 peak_mib=2842
+train 200/9000 loss=0.064303 peak_mib=2842
+train 300/9000 loss=0.065446 peak_mib=2842
+train 400/9000 loss=0.055639 peak_mib=2842
+train 500/9000 loss=0.033632 peak_mib=2842
+train 600/9000 loss=0.050302 peak_mib=2844
+train 700/9000 loss=0.048090 peak_mib=2844
+train 800/9000 loss=0.063748 peak_mib=2844
+train 900/9000 loss=0.054913 peak_mib=2845
+train 1000/9000 loss=0.037185 peak_mib=2845
+train 1100/9000 loss=0.058234 peak_mib=2845
+train 1200/9000 loss=0.044863 peak_mib=2845
+train 1300/9000 loss=0.036149 peak_mib=2845
+train 1400/9000 loss=0.031620 peak_mib=2845
+train 1500/9000 loss=0.061158 peak_mib=2845
+train 1600/9000 loss=0.037185 peak_mib=2845
+train 1700/9000 loss=0.039842 peak_mib=2845
+train 1800/9000 loss=0.036918 peak_mib=2845
+train 1900/9000 loss=0.049648 peak_mib=2845
+train 2000/9000 loss=0.062785 peak_mib=2845
+train 2100/9000 loss=0.052787 peak_mib=2845
+train 2200/9000 loss=0.051171 peak_mib=2845
+train 2300/9000 loss=0.047635 peak_mib=2845
+train 2400/9000 loss=0.050155 peak_mib=2845
+train 2500/9000 loss=0.044191 peak_mib=2845
+train 2600/9000 loss=0.037073 peak_mib=2845
+train 2700/9000 loss=0.028882 peak_mib=2845
+train 2800/9000 loss=0.049122 peak_mib=2849
+train 2900/9000 loss=0.038059 peak_mib=2849
+train 3000/9000 loss=0.042578 peak_mib=2849
+train 3100/9000 loss=0.055003 peak_mib=2849
+train 3200/9000 loss=0.029806 peak_mib=2849
+train 3300/9000 loss=0.032773 peak_mib=2849
+train 3400/9000 loss=0.025330 peak_mib=2849
+train 3500/9000 loss=0.030840 peak_mib=2849
+train 3600/9000 loss=0.026677 peak_mib=2849
+train 3700/9000 loss=0.066306 peak_mib=2849
+train 3800/9000 loss=0.040654 peak_mib=2849
+train 3900/9000 loss=0.038959 peak_mib=2849
+train 4000/9000 loss=0.058924 peak_mib=2849
+train 4100/9000 loss=0.044613 peak_mib=2849
+train 4200/9000 loss=0.038413 peak_mib=2849
+train 4300/9000 loss=0.033233 peak_mib=2849
+train 4400/9000 loss=0.043999 peak_mib=2849
+train 4500/9000 loss=0.032780 peak_mib=2849
+train 4600/9000 loss=0.038073 peak_mib=2849
+train 4700/9000 loss=0.035362 peak_mib=2849
+train 4800/9000 loss=0.033100 peak_mib=2849
+train 4900/9000 loss=0.026056 peak_mib=2849
+train 5000/9000 loss=0.032332 peak_mib=2849
+train 5100/9000 loss=0.057960 peak_mib=2849
+train 5200/9000 loss=0.041929 peak_mib=2849
+train 5300/9000 loss=0.027943 peak_mib=2849
+train 5400/9000 loss=0.048453 peak_mib=2849
+train 5500/9000 loss=0.056362 peak_mib=2849
+train 5600/9000 loss=0.048840 peak_mib=2849
+train 5700/9000 loss=0.073503 peak_mib=2849
+train 5800/9000 loss=0.054168 peak_mib=2849
+train 5900/9000 loss=0.029173 peak_mib=2849
+train 6000/9000 loss=0.035104 peak_mib=2849
+train 6100/9000 loss=0.029955 peak_mib=2849
+train 6200/9000 loss=0.028161 peak_mib=2849
+train 6300/9000 loss=0.023883 peak_mib=2849
+train 6400/9000 loss=0.022522 peak_mib=2849
+train 6500/9000 loss=0.041510 peak_mib=2849
+train 6600/9000 loss=0.040059 peak_mib=2849
+train 6700/9000 loss=0.043569 peak_mib=2849
+train 6800/9000 loss=0.031585 peak_mib=2849
+train 6900/9000 loss=0.075830 peak_mib=2849
+train 7000/9000 loss=0.039020 peak_mib=2849
+train 7100/9000 loss=0.032959 peak_mib=2849
+train 7200/9000 loss=0.035804 peak_mib=2849
+train 7300/9000 loss=0.047369 peak_mib=2849
+train 7400/9000 loss=0.042537 peak_mib=2849
+train 7500/9000 loss=0.029585 peak_mib=2849
+train 7600/9000 loss=0.039393 peak_mib=2849
+train 7700/9000 loss=0.119145 peak_mib=2849
+train 7800/9000 loss=0.046449 peak_mib=2849
+train 7900/9000 loss=0.027785 peak_mib=2849
+train 8000/9000 loss=0.035736 peak_mib=2849
+train 8100/9000 loss=0.026345 peak_mib=2849
+train 8200/9000 loss=0.036876 peak_mib=2849
+train 8300/9000 loss=0.042553 peak_mib=2849
+train 8400/9000 loss=0.049144 peak_mib=2849
+train 8500/9000 loss=0.037863 peak_mib=2849
+train 8600/9000 loss=0.038542 peak_mib=2849
+train 8700/9000 loss=0.026586 peak_mib=2849
+train 8800/9000 loss=0.046249 peak_mib=2849
+train 8900/9000 loss=0.038300 peak_mib=2849
+train 9000/9000 loss=0.029801 peak_mib=2849
+val_finetuned 100/421
+val_finetuned 200/421
+val_finetuned 300/421
+val_finetuned 400/421
+val_finetuned {'iou': 0.9831725784595658, 'boundary_f': 0.9325318364750931, 'latency_ms': 85.28336718890843}
+Traceback (most recent call last):
+  File "<PROJECT>/work176_train_p3m_sam.py", line 278, in <module>
+    main()
+  File "<PROJECT>/work176_train_p3m_sam.py", line 271, in main
+    results.update({k + "_finetuned": evaluate(model, v, k + "_finetuned", args.out) for k, v in tests.items()})
+  File "<PROJECT>/work176_train_p3m_sam.py", line 271, in <dictcomp>
+    results.update({k + "_finetuned": evaluate(model, v, k + "_finetuned", args.out) for k, v in tests.items()})
+  File "<CONDA_ROOT>/envs/videomama/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "<PROJECT>/work176_train_p3m_sam.py", line 168, in evaluate
+    image, target, box = load(pair)
+  File "<PROJECT>/work176_train_p3m_sam.py", line 40, in load
+    raise ValueError(f"Unsupported alpha shape or type: {alpha_path}")
+ValueError: Unsupported alpha shape or type: <DATA_ROOT>/P3M-10k/validation/P3M-500-P/mask/p_173164aa.png

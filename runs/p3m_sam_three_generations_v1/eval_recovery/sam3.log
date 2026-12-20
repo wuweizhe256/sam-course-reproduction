@@ -1,0 +1,29 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+<PROJECT>/sam3/sam3/model_builder.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+<CONDA_ROOT>/envs/sam3matting/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+p_baseline 100/500
+p_baseline 200/500
+p_baseline 300/500
+p_baseline 400/500
+p_baseline 500/500
+p_baseline {'iou': 0.9282233655642815, 'boundary_f': 0.6972426161866798, 'latency_ms': 67.23337738215923}
+np_baseline 100/500
+np_baseline 200/500
+np_baseline 300/500
+np_baseline 400/500
+np_baseline 500/500
+np_baseline {'iou': 0.9597674007525566, 'boundary_f': 0.8509941556796293, 'latency_ms': 67.28471790999174}
+p_finetuned 100/500
+p_finetuned 200/500
+p_finetuned 300/500
+p_finetuned 400/500
+p_finetuned 500/500
+p_finetuned {'iou': 0.9861934064089378, 'boundary_f': 0.9518861088283271, 'latency_ms': 66.18842048943043}
+np_finetuned 100/500
+np_finetuned 200/500
+np_finetuned 300/500
+np_finetuned 400/500
+np_finetuned 500/500
+np_finetuned {'iou': 0.9842391735130214, 'boundary_f': 0.9397136585232593, 'latency_ms': 66.46607373654842}

@@ -1,0 +1,9 @@
+{
+  "sequences": 30,
+  "frames_written": 1999,
+  "seeded_objects": 61,
+  "propagation_seconds": 70.84659419208765,
+  "propagation_fps": 28.215894113132315,
+  "mask_init_seconds": 0.6274168938398361,
+  "peak_allocated_mib": 1241
+}

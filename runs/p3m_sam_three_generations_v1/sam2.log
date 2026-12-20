@@ -1,0 +1,111 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+train 4/9000 loss=0.132631 peak_mib=843
+train 100/9000 loss=0.030247 peak_mib=878
+train 200/9000 loss=0.021447 peak_mib=878
+train 300/9000 loss=0.017252 peak_mib=878
+train 400/9000 loss=0.018855 peak_mib=878
+train 500/9000 loss=0.014141 peak_mib=878
+train 600/9000 loss=0.016489 peak_mib=879
+train 700/9000 loss=0.018158 peak_mib=879
+train 800/9000 loss=0.023259 peak_mib=879
+train 900/9000 loss=0.029731 peak_mib=881
+train 1000/9000 loss=0.019596 peak_mib=881
+train 1100/9000 loss=0.022956 peak_mib=881
+train 1200/9000 loss=0.028412 peak_mib=881
+train 1300/9000 loss=0.019157 peak_mib=881
+train 1400/9000 loss=0.017907 peak_mib=881
+train 1500/9000 loss=0.020066 peak_mib=881
+train 1600/9000 loss=0.019029 peak_mib=881
+train 1700/9000 loss=0.017851 peak_mib=881
+train 1800/9000 loss=0.018148 peak_mib=881
+train 1900/9000 loss=0.023247 peak_mib=881
+train 2000/9000 loss=0.030273 peak_mib=881
+train 2100/9000 loss=0.060774 peak_mib=881
+train 2200/9000 loss=0.028407 peak_mib=881
+train 2300/9000 loss=0.024882 peak_mib=881
+train 2400/9000 loss=0.018649 peak_mib=881
+train 2500/9000 loss=0.023014 peak_mib=881
+train 2600/9000 loss=0.020180 peak_mib=881
+train 2700/9000 loss=0.014330 peak_mib=881
+train 2800/9000 loss=0.020154 peak_mib=884
+train 2900/9000 loss=0.019304 peak_mib=884
+train 3000/9000 loss=0.016865 peak_mib=884
+train 3100/9000 loss=0.026523 peak_mib=884
+train 3200/9000 loss=0.016594 peak_mib=884
+train 3300/9000 loss=0.014938 peak_mib=884
+train 3400/9000 loss=0.020850 peak_mib=884
+train 3500/9000 loss=0.019006 peak_mib=884
+train 3600/9000 loss=0.015413 peak_mib=884
+train 3700/9000 loss=0.022507 peak_mib=884
+train 3800/9000 loss=0.016171 peak_mib=884
+train 3900/9000 loss=0.016576 peak_mib=884
+train 4000/9000 loss=0.019105 peak_mib=884
+train 4100/9000 loss=0.017485 peak_mib=884
+train 4200/9000 loss=0.028947 peak_mib=884
+train 4300/9000 loss=0.020988 peak_mib=884
+train 4400/9000 loss=0.019423 peak_mib=884
+train 4500/9000 loss=0.017606 peak_mib=884
+train 4600/9000 loss=0.015487 peak_mib=884
+train 4700/9000 loss=0.017042 peak_mib=884
+train 4800/9000 loss=0.020727 peak_mib=884
+train 4900/9000 loss=0.016343 peak_mib=884
+train 5000/9000 loss=0.029426 peak_mib=884
+train 5100/9000 loss=0.061342 peak_mib=884
+train 5200/9000 loss=0.041338 peak_mib=884
+train 5300/9000 loss=0.016428 peak_mib=884
+train 5400/9000 loss=0.025492 peak_mib=884
+train 5500/9000 loss=0.022427 peak_mib=884
+train 5600/9000 loss=0.025131 peak_mib=884
+train 5700/9000 loss=0.019289 peak_mib=884
+train 5800/9000 loss=0.018397 peak_mib=884
+train 5900/9000 loss=0.015003 peak_mib=884
+train 6000/9000 loss=0.015744 peak_mib=884
+train 6100/9000 loss=0.016291 peak_mib=884
+train 6200/9000 loss=0.019134 peak_mib=884
+train 6300/9000 loss=0.013841 peak_mib=884
+train 6400/9000 loss=0.014650 peak_mib=884
+train 6500/9000 loss=0.019502 peak_mib=884
+train 6600/9000 loss=0.024144 peak_mib=884
+train 6700/9000 loss=0.018793 peak_mib=884
+train 6800/9000 loss=0.019578 peak_mib=884
+train 6900/9000 loss=0.021131 peak_mib=884
+train 7000/9000 loss=0.015278 peak_mib=884
+train 7100/9000 loss=0.015197 peak_mib=884
+train 7200/9000 loss=0.025325 peak_mib=884
+train 7300/9000 loss=0.018672 peak_mib=884
+train 7400/9000 loss=0.017055 peak_mib=884
+train 7500/9000 loss=0.018108 peak_mib=884
+train 7600/9000 loss=0.020501 peak_mib=884
+train 7700/9000 loss=0.031401 peak_mib=884
+train 7800/9000 loss=0.027349 peak_mib=884
+train 7900/9000 loss=0.015582 peak_mib=884
+train 8000/9000 loss=0.023570 peak_mib=884
+train 8100/9000 loss=0.015712 peak_mib=884
+train 8200/9000 loss=0.020382 peak_mib=884
+train 8300/9000 loss=0.017798 peak_mib=884
+train 8400/9000 loss=0.032350 peak_mib=884
+train 8500/9000 loss=0.022196 peak_mib=884
+train 8600/9000 loss=0.016750 peak_mib=884
+train 8700/9000 loss=0.015591 peak_mib=884
+train 8800/9000 loss=0.020269 peak_mib=884
+train 8900/9000 loss=0.017973 peak_mib=884
+train 9000/9000 loss=0.015959 peak_mib=884
+val_finetuned 100/421
+val_finetuned 200/421
+val_finetuned 300/421
+val_finetuned 400/421
+val_finetuned {'iou': 0.990264265902138, 'boundary_f': 0.9715829576905582, 'latency_ms': 77.0979411103663}
+Traceback (most recent call last):
+  File "<PROJECT>/work176_train_p3m_sam.py", line 278, in <module>
+    main()
+  File "<PROJECT>/work176_train_p3m_sam.py", line 271, in main
+    results.update({k + "_finetuned": evaluate(model, v, k + "_finetuned", args.out) for k, v in tests.items()})
+  File "<PROJECT>/work176_train_p3m_sam.py", line 271, in <dictcomp>
+    results.update({k + "_finetuned": evaluate(model, v, k + "_finetuned", args.out) for k, v in tests.items()})
+  File "<CONDA_ROOT>/envs/videomama/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "<PROJECT>/work176_train_p3m_sam.py", line 168, in evaluate
+    image, target, box = load(pair)
+  File "<PROJECT>/work176_train_p3m_sam.py", line 40, in load
+    raise ValueError(f"Unsupported alpha shape or type: {alpha_path}")
+ValueError: Unsupported alpha shape or type: <DATA_ROOT>/P3M-10k/validation/P3M-500-P/mask/p_173164aa.png

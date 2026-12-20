@@ -1,0 +1,17 @@
+{
+  "model": "sam",
+  "checkpoint": "<PROJECT>/checkpoints/sam_vit_b_01ec64.pth",
+  "seed": 176,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "effective_batch": 1,
+  "epochs": 1,
+  "train_samples": 1,
+  "smoke": true,
+  "torch": "2.5.1+cu124",
+  "mask_threshold": 128,
+  "task": "ground-truth box prompted binary portrait segmentation",
+  "loss": "BCEWithLogits + Dice",
+  "optimizer": "AdamW",
+  "cuda": "12.4"
+}

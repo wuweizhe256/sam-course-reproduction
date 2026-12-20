@@ -1,0 +1,25 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+p_baseline 100/500
+p_baseline 200/500
+p_baseline 300/500
+p_baseline 400/500
+p_baseline 500/500
+p_baseline {'iou': 0.9578548502479717, 'boundary_f': 0.8526417288887009, 'latency_ms': 76.49726114422083}
+np_baseline 100/500
+np_baseline 200/500
+np_baseline 300/500
+np_baseline 400/500
+np_baseline 500/500
+np_baseline {'iou': 0.9552970560549464, 'boundary_f': 0.8543707466196557, 'latency_ms': 73.13165501505136}
+p_finetuned 100/500
+p_finetuned 200/500
+p_finetuned 300/500
+p_finetuned 400/500
+p_finetuned 500/500
+p_finetuned {'iou': 0.9885070832525495, 'boundary_f': 0.9767119040829789, 'latency_ms': 72.71734964847565}
+np_finetuned 100/500
+np_finetuned 200/500
+np_finetuned 300/500
+np_finetuned 400/500
+np_finetuned 500/500
+np_finetuned {'iou': 0.9881607850944144, 'boundary_f': 0.9721870059825496, 'latency_ms': 72.41033957153559}

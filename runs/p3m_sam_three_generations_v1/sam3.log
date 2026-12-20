@@ -1,0 +1,115 @@
+split_sha256 2de97b7923ed116dfb4ce10f5c9cad99a32dd9ca4ef0d6d0488dc51e9eff5133
+<PROJECT>/sam3/sam3/model_builder.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+<CONDA_ROOT>/envs/sam3matting/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+train 4/9000 loss=0.078756 peak_mib=3896
+train 100/9000 loss=0.143086 peak_mib=3930
+train 200/9000 loss=0.129549 peak_mib=3930
+train 300/9000 loss=0.092443 peak_mib=3930
+train 400/9000 loss=0.070928 peak_mib=3930
+train 500/9000 loss=0.062588 peak_mib=3930
+train 600/9000 loss=0.062297 peak_mib=3932
+train 700/9000 loss=0.056702 peak_mib=3932
+train 800/9000 loss=0.059205 peak_mib=3932
+train 900/9000 loss=0.048798 peak_mib=3932
+train 1000/9000 loss=0.039103 peak_mib=3932
+train 1100/9000 loss=0.048834 peak_mib=3932
+train 1200/9000 loss=0.047259 peak_mib=3932
+train 1300/9000 loss=0.050157 peak_mib=3932
+train 1400/9000 loss=0.038446 peak_mib=3932
+train 1500/9000 loss=0.038933 peak_mib=3932
+train 1600/9000 loss=0.031247 peak_mib=3932
+train 1700/9000 loss=0.037850 peak_mib=3932
+train 1800/9000 loss=0.030062 peak_mib=3932
+train 1900/9000 loss=0.035290 peak_mib=3932
+train 2000/9000 loss=0.043615 peak_mib=3932
+train 2100/9000 loss=0.037258 peak_mib=3932
+train 2200/9000 loss=0.035173 peak_mib=3932
+train 2300/9000 loss=0.033319 peak_mib=3932
+train 2400/9000 loss=0.034690 peak_mib=3932
+train 2500/9000 loss=0.030363 peak_mib=3932
+train 2600/9000 loss=0.027907 peak_mib=3932
+train 2700/9000 loss=0.035793 peak_mib=3932
+train 2800/9000 loss=0.033581 peak_mib=3936
+train 2900/9000 loss=0.027945 peak_mib=3936
+train 3000/9000 loss=0.030325 peak_mib=3936
+train 3100/9000 loss=0.037157 peak_mib=3936
+train 3200/9000 loss=0.027056 peak_mib=3936
+train 3300/9000 loss=0.024106 peak_mib=3936
+train 3400/9000 loss=0.025362 peak_mib=3936
+train 3500/9000 loss=0.028971 peak_mib=3936
+train 3600/9000 loss=0.023139 peak_mib=3936
+train 3700/9000 loss=0.028190 peak_mib=3936
+train 3800/9000 loss=0.025581 peak_mib=3936
+train 3900/9000 loss=0.027127 peak_mib=3936
+train 4000/9000 loss=0.030688 peak_mib=3936
+train 4100/9000 loss=0.040986 peak_mib=3936
+train 4200/9000 loss=0.027112 peak_mib=3936
+train 4300/9000 loss=0.027514 peak_mib=3936
+train 4400/9000 loss=0.028249 peak_mib=3936
+train 4500/9000 loss=0.023819 peak_mib=3936
+train 4600/9000 loss=0.026658 peak_mib=3936
+train 4700/9000 loss=0.025732 peak_mib=3936
+train 4800/9000 loss=0.030813 peak_mib=3936
+train 4900/9000 loss=0.023003 peak_mib=3936
+train 5000/9000 loss=0.023318 peak_mib=3936
+train 5100/9000 loss=0.042003 peak_mib=3936
+train 5200/9000 loss=0.026900 peak_mib=3936
+train 5300/9000 loss=0.019752 peak_mib=3936
+train 5400/9000 loss=0.028653 peak_mib=3936
+train 5500/9000 loss=0.021675 peak_mib=3936
+train 5600/9000 loss=0.027616 peak_mib=3936
+train 5700/9000 loss=0.025983 peak_mib=3936
+train 5800/9000 loss=0.027890 peak_mib=3936
+train 5900/9000 loss=0.021137 peak_mib=3936
+train 6000/9000 loss=0.025103 peak_mib=3936
+train 6100/9000 loss=0.022478 peak_mib=3936
+train 6200/9000 loss=0.031001 peak_mib=3936
+train 6300/9000 loss=0.020979 peak_mib=3936
+train 6400/9000 loss=0.020763 peak_mib=3936
+train 6500/9000 loss=0.025177 peak_mib=3936
+train 6600/9000 loss=0.026410 peak_mib=3936
+train 6700/9000 loss=0.029064 peak_mib=3936
+train 6800/9000 loss=0.023946 peak_mib=3936
+train 6900/9000 loss=0.026912 peak_mib=3936
+train 7000/9000 loss=0.023868 peak_mib=3936
+train 7100/9000 loss=0.020257 peak_mib=3936
+train 7200/9000 loss=0.027665 peak_mib=3936
+train 7300/9000 loss=0.044545 peak_mib=3936
+train 7400/9000 loss=0.023390 peak_mib=3936
+train 7500/9000 loss=0.027700 peak_mib=3936
+train 7600/9000 loss=0.029150 peak_mib=3936
+train 7700/9000 loss=0.027442 peak_mib=3936
+train 7800/9000 loss=0.023822 peak_mib=3936
+train 7900/9000 loss=0.022687 peak_mib=3936
+train 8000/9000 loss=0.023332 peak_mib=3936
+train 8100/9000 loss=0.022868 peak_mib=3936
+train 8200/9000 loss=0.026821 peak_mib=3936
+train 8300/9000 loss=0.022572 peak_mib=3936
+train 8400/9000 loss=0.038252 peak_mib=3936
+train 8500/9000 loss=0.024890 peak_mib=3936
+train 8600/9000 loss=0.023383 peak_mib=3936
+train 8700/9000 loss=0.022679 peak_mib=3936
+train 8800/9000 loss=0.028451 peak_mib=3936
+train 8900/9000 loss=0.021981 peak_mib=3936
+train 9000/9000 loss=0.021893 peak_mib=3936
+val_finetuned 100/421
+val_finetuned 200/421
+val_finetuned 300/421
+val_finetuned 400/421
+val_finetuned {'iou': 0.9874785564355788, 'boundary_f': 0.9481939812718375, 'latency_ms': 67.21975499511898}
+Traceback (most recent call last):
+  File "<PROJECT>/work176_train_p3m_sam.py", line 278, in <module>
+    main()
+  File "<PROJECT>/work176_train_p3m_sam.py", line 271, in main
+    results.update({k + "_finetuned": evaluate(model, v, k + "_finetuned", args.out) for k, v in tests.items()})
+  File "<PROJECT>/work176_train_p3m_sam.py", line 271, in <dictcomp>
+    results.update({k + "_finetuned": evaluate(model, v, k + "_finetuned", args.out) for k, v in tests.items()})
+  File "<CONDA_ROOT>/envs/sam3matting/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "<PROJECT>/work176_train_p3m_sam.py", line 168, in evaluate
+    image, target, box = load(pair)
+  File "<PROJECT>/work176_train_p3m_sam.py", line 40, in load
+    raise ValueError(f"Unsupported alpha shape or type: {alpha_path}")
+ValueError: Unsupported alpha shape or type: <DATA_ROOT>/P3M-10k/validation/P3M-500-P/mask/p_173164aa.png
