@@ -49,19 +49,20 @@ def load(pair):
 
 
 class BoxModel:
-    def __init__(self, kind, checkpoint):
+    def __init__(self, kind, checkpoint, device="cuda"):
         self.kind = kind
+        self.device = device
         if kind == "sam":
             from segment_anything import SamPredictor, sam_model_registry
 
-            self.model = sam_model_registry["vit_b"](checkpoint=str(checkpoint)).cuda()
+            self.model = sam_model_registry["vit_b"](checkpoint=str(checkpoint)).to(device)
             self.predictor = SamPredictor(self.model)
             self.decoder = self.model.mask_decoder
         elif kind == "sam2":
             from sam2.build_sam import build_sam2
             from sam2.sam2_image_predictor import SAM2ImagePredictor
 
-            self.model = build_sam2("configs/sam2/sam2_hiera_b+.yaml", str(checkpoint), device="cuda", apply_postprocessing=False)
+            self.model = build_sam2("configs/sam2/sam2_hiera_b+.yaml", str(checkpoint), device=device, apply_postprocessing=False)
             self.predictor = SAM2ImagePredictor(self.model)
             self.decoder = self.model.sam_mask_decoder
         else:
@@ -70,12 +71,13 @@ class BoxModel:
 
             self.model = build_sam3_image_model(
                 checkpoint_path=str(checkpoint),
+                device=device,
                 load_from_HF=False,
                 enable_inst_interactivity=True,
                 enable_segmentation=False,
             )
             self.predictor = self.model.inst_interactive_predictor
-            self.processor = Sam3Processor(self.model)
+            self.processor = Sam3Processor(self.model, device=device)
             self.decoder = self.predictor.model.sam_mask_decoder
 
         self.model.eval().requires_grad_(False)
@@ -92,13 +94,13 @@ class BoxModel:
             predictor.set_image(image)
             enc = self.model.prompt_encoder
             box = predictor.transform.apply_boxes(box[None], image.shape[:2])
-            box = torch.as_tensor(box, device="cuda", dtype=torch.float32)
+            box = torch.as_tensor(box, device=self.device, dtype=torch.float32)
             sparse, dense = enc(points=None, boxes=box, masks=None)
             return predictor.features, sparse, dense, enc.get_dense_pe(), {}
 
         tracker = predictor.model
         if self.kind == "sam3":
-            pixels = torch.from_numpy(image).permute(2, 0, 1).to("cuda")
+            pixels = torch.from_numpy(image).permute(2, 0, 1).to(self.device)
             pixels = self.processor.transform(pixels).unsqueeze(0)
             backbone = self.model.backbone.forward_image(pixels)["sam2_backbone_out"]
             backbone["backbone_fpn"][0] = self.decoder.conv_s0(backbone["backbone_fpn"][0])
@@ -113,9 +115,9 @@ class BoxModel:
             predictor.set_image(image)
             state = predictor._features
             features = [*state["high_res_feats"], state["image_embed"]]
-        box = torch.as_tensor(box, device="cuda", dtype=torch.float32)
+        box = torch.as_tensor(box, device=self.device, dtype=torch.float32)
         box = predictor._transforms.transform_boxes(box, normalize=True, orig_hw=image.shape[:2])
-        labels = torch.tensor([[2, 3]], dtype=torch.int, device="cuda")
+        labels = torch.tensor([[2, 3]], dtype=torch.int, device=self.device)
         enc = tracker.sam_prompt_encoder
         sparse, dense = enc(points=(box.reshape(1, 2, 2), labels), boxes=None, masks=None)
         return features[-1], sparse, dense, enc.get_dense_pe(), {

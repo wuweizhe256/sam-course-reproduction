@@ -29,7 +29,7 @@ DAVIS uses pretrained video trackers without P3M fine-tuning, on the official 30
 - `checks/`: small-sample checks.
 - [Chinese presentation handoff](handoff.zh.md): model timeline, references, experiments and presentation outline.
 
-Log paths are redacted for sharing; numerical results are unchanged. The separate local backup contains the original logs, upstream source snapshots, trained decoder checkpoints and DAVIS predictions. We do not redistribute pretrained weights, training-derived binary checkpoints or datasets here.
+Log paths are redacted for sharing; numerical results are unchanged. The separate local backup contains the original logs, upstream source snapshots, trained decoder checkpoints and DAVIS predictions. We do not redistribute pretrained weights, training-derived binary checkpoints or full datasets here. [Five selected qualitative examples](cases/) are included for the course presentation.
 
 ## Reproduction dependencies
 
